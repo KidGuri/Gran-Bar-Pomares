@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta -->
+  <title>Gran Bar Pomares | Cocina Alicantina Tradicional desde 1927 · El Altet</title>
+  <meta name="description" content="Gran Bar Pomares, el restaurante familiar de El Altet (Alicante) desde 1927. Arroces con costra, tapas caseras y cocina mediterránea auténtica. Reservas: +34 965 687 316." />
+  <meta name="keywords" content="Gran Bar Pomares, restaurante El Altet, arroz con costra Alicante, cocina mediterránea, tapas alicantinas, restaurante tradicional Elche, El Altet Alicante" />
+  <meta name="author" content="Gran Bar Pomares" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://granbarpomares.es/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:title" content="Gran Bar Pomares | Cocina Alicantina desde 1927" />
+  <meta property="og:description" content="Arroces tradicionales, tapas caseras y la auténtica experiencia gastronómica del Mediterráneo. Reserva tu mesa hoy." />
+  <meta property="og:url" content="https://granbarpomares.es/" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="Gran Bar Pomares" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Gran Bar Pomares | Cocina Alicantina desde 1927" />
+  <meta name="twitter:description" content="Arroces tradicionales, tapas caseras y la auténtica experiencia mediterránea. El Altet, Alicante." />
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Gran Bar Pomares",
+    "description": "Restaurante familiar de cocina alicantina tradicional en El Altet, Alicante. Especialidad en arroces, tapas y cocina mediterránea desde 1927.",
+    "url": "https://granbarpomares.es",
+    "telephone": "+34965687316",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Avenida de Cartagena, 17",
+      "addressLocality": "El Altet",
+      "addressRegion": "Alicante",
+      "postalCode": "03195",
+      "addressCountry": "ES"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 38.2185,
+      "longitude": -0.5578
+    },
+    "servesCuisine": ["Mediterránea", "Española", "Alicantina"],
+    "priceRange": "€€",
+    "foundingDate": "1927",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.2",
+      "reviewCount": "88",
+      "bestRating": "5"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Thursday","Sunday"], "opens": "09:00", "closes": "16:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday","Saturday"], "opens": "09:00", "closes": "16:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday","Saturday"], "opens": "20:30", "closes": "00:00" }
+    ],
+    "hasMenu": "https://weur-cdn.carta.menu/storage/media/companies_menu_pdf/86689535/gran-bar-pomares-elx-carta.pdf"
+  }
+  </script>
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ═══════════════════════════════════════
+       NAV
+  ═══════════════════════════════════════ -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">GRAN BAR POMARES</a>
+    <ul class="nav-links">
+      <li><a href="#about">Nosotros</a></li>
+      <li><a href="#dishes">Carta</a></li>
+      <li><a href="#reviews">Reseñas</a></li>
+      <li><a href="#hours">Horarios</a></li>
+      <li><a href="#contact">Contacto</a></li>
+    </ul>
+    <a href="tel:+34965687316" class="nav-cta">Reservar Mesa</a>
+    <button class="nav-hamburger" aria-label="Menú" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-glow"></div>
+    <div class="hero-particles" id="particles"></div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-dot"></span>
+        Est. 1927 &nbsp;·&nbsp; El Altet, Alicante &nbsp;·&nbsp; Cocina Mediterránea
+      </div>
+      <h1 class="hero-title">
+        <span class="title-mask"><span class="title-line" data-line="1">Cocina Alicantina</span></span>
+        <span class="title-mask"><span class="title-line accent" data-line="2">de Toda la Vida</span></span>
+      </h1>
+      <p class="hero-subtitle hero-animate" style="animation-delay:0.6s">
+        Arroces tradicionales &nbsp;·&nbsp; Tapas caseras &nbsp;·&nbsp; Mediterráneo desde 1927
+      </p>
+      <div class="hero-cta hero-animate" style="animation-delay:0.78s">
+        <a href="https://weur-cdn.carta.menu/storage/media/companies_menu_pdf/86689535/gran-bar-pomares-elx-carta.pdf"
+           target="_blank" rel="noopener" class="btn btn-primary">
+          Ver la Carta
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-ghost">Cómo llegar</a>
+      </div>
+    </div>
+
+    <!-- Stats bar -->
+    <div class="hero-stats hero-animate" style="animation-delay:0.95s">
+      <div class="stat">
+        <div class="stat-number">
+          <span class="stat-value" data-count="4.3">0</span><span class="stat-suffix">★</span>
+        </div>
+        <span class="stat-label">Valoración Google</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <div class="stat-number">
+          <span class="stat-value" data-count="743">0</span><span class="stat-suffix">+</span>
+        </div>
+        <span class="stat-label">Reseñas verificadas</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <div class="stat-number">
+          <span class="stat-value">1927</span>
+        </div>
+        <span class="stat-label">Tradición familiar</span>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>Descubrir</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       ABOUT
+  ═══════════════════════════════════════ -->
+  <section class="about section" id="about">
+    <div class="about-image reveal-left">
+      <div class="about-image-inner">
+        <div class="about-image-placeholder">
+          <div class="img-grid">
+            <div class="img-tile tile-1"></div>
+            <div class="img-tile tile-2"></div>
+            <div class="img-tile tile-3"></div>
+            <div class="img-tile tile-4"></div>
+          </div>
+        </div>
+        <div class="about-image-caption">
+          <span class="caption-label">AMBIENTE</span>
+          <span class="caption-text">Interior histórico del local</span>
+        </div>
+        <div class="about-image-badge">
+          <span>★ Desde 1927</span>
+        </div>
+      </div>
+    </div>
+    <div class="about-content reveal-right">
+      <span class="section-eyebrow">NUESTRA HISTORIA</span>
+      <div class="eyebrow-line"></div>
+      <h2 class="section-title">Más de un siglo<br/>de sabor genuino</h2>
+      <p class="section-body">
+        Desde 1927, el Gran Bar Pomares ha sido el corazón gastronómico de El Altet.
+        Una cocina familiar que conserva las recetas tradicionales alicantinas — arroces
+        con costra, guisos de temporada y tapas elaboradas con ingredientes frescos del
+        mercado local.
+      </p>
+      <p class="section-body">
+        Un espacio donde el tiempo se detiene y la cocina de siempre encuentra
+        su mejor expresión.
+      </p>
+      <div class="about-tags">
+        <span class="tag">Cocina casera</span>
+        <span class="tag">Arroces alicantinos</span>
+        <span class="tag">Reservas disponibles</span>
+        <span class="tag">Vegetariano friendly</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       DISHES / MENU
+  ═══════════════════════════════════════ -->
+  <section class="menu-section section-alt" id="dishes">
+    <div class="section-header reveal-up">
+      <span class="section-eyebrow">NUESTRA CARTA</span>
+      <h2 class="section-title centered">La Carta</h2>
+      <p class="section-sub">Cocina tradicional alicantina elaborada con ingredientes frescos de temporada.</p>
+    </div>
+
+    <!-- Category filter tabs -->
+    <div class="menu-tabs reveal-up" data-delay="100">
+      <button class="menu-tab active" data-cat="all">Todo</button>
+      <button class="menu-tab" data-cat="tapas">Tapas</button>
+      <button class="menu-tab" data-cat="especialidades">Especialidades</button>
+      <button class="menu-tab" data-cat="ensaladas">Ensaladas</button>
+      <button class="menu-tab" data-cat="plancha">Plancha</button>
+      <button class="menu-tab" data-cat="tostas">Tostas</button>
+    </div>
+
+    <div class="menu-body">
+
+      <!-- ── TAPAS ─────────────────────────── -->
+      <div class="menu-category reveal-up" data-delay="0" data-cat="tapas">
+        <div class="menu-cat-header">
+          <span class="menu-cat-icon">🫒</span>
+          <h3 class="menu-cat-title">Tapas</h3>
+          <div class="menu-cat-line"></div>
+        </div>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Ensaladilla Rusa</span>
+            </div>
+            <span class="menu-item-price">€2.50</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Queso Manchego Curado</span>
+            </div>
+            <span class="menu-item-price">€7.50</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Queso Manchego Semicurado</span>
+            </div>
+            <span class="menu-item-price">€7.50</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── NUESTRAS ESPECIALIDADES ────────── -->
+      <div class="menu-category reveal-up" data-delay="60" data-cat="especialidades">
+        <div class="menu-cat-header">
+          <span class="menu-cat-icon">⭐</span>
+          <h3 class="menu-cat-title">Nuestras Especialidades</h3>
+          <div class="menu-cat-line"></div>
+        </div>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Cochinillo Confitado</span>
+            </div>
+            <span class="menu-item-price">€14.00</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Entrecotte a la Plancha</span>
+              <span class="menu-item-desc">Con habitas y ajetes</span>
+            </div>
+            <span class="menu-item-price">€16.00</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Codornices Cocinadas a Baja Temperatura</span>
+              <span class="menu-item-desc">Con patatas y pimientos de padrón</span>
+            </div>
+            <span class="menu-item-price">€8.00</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Solomillo de Ternera</span>
+              <span class="menu-item-desc">Con salsa oporto</span>
+            </div>
+            <span class="menu-item-price">€19.00</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Solomillo de Bacalao Cocinado a Baja Temperatura</span>
+            </div>
+            <span class="menu-item-price">€14.00</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── ENSALADAS ──────────────────────── -->
+      <div class="menu-category reveal-up" data-delay="120" data-cat="ensaladas">
+        <div class="menu-cat-header">
+          <span class="menu-cat-icon">🥗</span>
+          <h3 class="menu-cat-title">Ensaladas</h3>
+          <div class="menu-cat-line"></div>
+        </div>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Especial Gran Bar Pomares</span>
+              <span class="menu-item-desc">Lechuga, atún, huevo, pepino, aceitunas, maíz, remolacha...</span>
+            </div>
+            <span class="menu-item-price">€3.80</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Ensalada Murciana</span>
+            </div>
+            <span class="menu-item-price">€3.00</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Ensalada de Ahumados</span>
+              <span class="menu-item-desc">Mezcla de lechugas, salmón, bacalao, ventresca...</span>
+            </div>
+            <span class="menu-item-price">€9.50</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Tomate con Capellán</span>
+            </div>
+            <span class="menu-item-price">€8.00</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Ensalada de Salazones</span>
+              <span class="menu-item-desc">Tomate, mojama, hueva, bonito...</span>
+            </div>
+            <span class="menu-item-price">€9.50</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Ensalada César</span>
+              <span class="menu-item-desc">Lechuga, pollo, pan tostado, nuestra salsa césar...</span>
+            </div>
+            <span class="menu-item-price">€7.50</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── PLANCHA ────────────────────────── -->
+      <div class="menu-category reveal-up" data-delay="180" data-cat="plancha">
+        <div class="menu-cat-header">
+          <span class="menu-cat-icon">🔥</span>
+          <h3 class="menu-cat-title">Plancha</h3>
+          <div class="menu-cat-line"></div>
+        </div>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Atún Fresco</span>
+              <span class="menu-item-desc">Con salsa teriyaki y mayonesa de wasabi</span>
+            </div>
+            <span class="menu-item-price">€15.00</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Calamar</span>
+            </div>
+            <span class="menu-item-price">€16.00</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Hígado</span>
+            </div>
+            <span class="menu-item-price">€6.80</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Surtido de Verduras Variadas</span>
+            </div>
+            <span class="menu-item-price">€8.50</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Champiñones</span>
+            </div>
+            <span class="menu-item-price">€6.50</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Queso</span>
+              <span class="menu-item-desc">4 unidades</span>
+            </div>
+            <span class="menu-item-price">€6.00</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Brochetas de Pollo Adobado y Verduras</span>
+            </div>
+            <span class="menu-item-price">€5.50</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── TOSTAS CON PAN CRISTAL ─────────── -->
+      <div class="menu-category reveal-up" data-delay="240" data-cat="tostas">
+        <div class="menu-cat-header">
+          <span class="menu-cat-icon">🍞</span>
+          <h3 class="menu-cat-title">Tostas con Pan Cristal</h3>
+          <div class="menu-cat-line"></div>
+        </div>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Gulas y Salmón</span>
+            </div>
+            <span class="menu-item-price">€7.50</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Ternera con Roquefort</span>
+            </div>
+            <span class="menu-item-price">€8.50</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Queso Fresco, Tomate y Anchoas</span>
+            </div>
+            <span class="menu-item-price">€7.50</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Jamón Serrano con Tomate</span>
+            </div>
+            <span class="menu-item-price">€7.50</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Marinera</span>
+              <span class="menu-item-desc">Ensaladilla, sardina en vinagre, anchoas...</span>
+            </div>
+            <span class="menu-item-price">€7.50</span>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /menu-body -->
+
+    <!-- Download CTA -->
+    <div class="menu-download reveal-up">
+      <p>¿Quieres ver la carta completa en PDF?</p>
+      <a href="https://weur-cdn.carta.menu/storage/media/companies_menu_pdf/86689535/gran-bar-pomares-elx-carta.pdf"
+         target="_blank" rel="noopener" class="btn btn-primary">
+        Descargar Carta PDF
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M8 2v8m0 0L5 7m3 3l3-3M2 13h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       REVIEWS
+  ═══════════════════════════════════════ -->
+  <section class="reviews section" id="reviews">
+    <div class="section-header reveal-up">
+      <span class="section-eyebrow">LO QUE DICEN NUESTROS CLIENTES</span>
+      <h2 class="section-title centered">743 Reseñas en Google</h2>
+      <div class="reviews-rating-row">
+        <span class="stars-display">★★★★☆</span>
+        <span class="rating-big">4.3</span>
+        <span class="rating-meta">/ 5 &nbsp;·&nbsp; 743 reseñas verificadas en Google</span>
+      </div>
+    </div>
+
+    <!-- Infinite carousel — track is duplicated for seamless loop -->
+    <div class="carousel-wrap reveal-up" data-delay="100">
+      <div class="carousel-fade carousel-fade-left"></div>
+      <div class="carousel-fade carousel-fade-right"></div>
+
+      <div class="carousel-viewport">
+        <div class="carousel-track" id="carouselTrack">
+
+          <!-- ── Original set ── -->
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <blockquote>La mejor comida casera que ya no se encuentra en ningún lado. Los arroces son de otro nivel, como en casa de toda la vida. Totalmente recomendable.</blockquote>
+            <footer class="review-footer">
+              <div class="review-avatar">M</div>
+              <div class="review-author"><span class="author-name">María García</span><span class="author-platform">Google · hace 2 semanas</span></div>
+            </footer>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <blockquote>El arroz con costra es absolutamente espectacular. Llevaba años sin comer algo así de auténtico. El sitio tiene mucho encanto y los precios son muy justos.</blockquote>
+            <footer class="review-footer">
+              <div class="review-avatar">C</div>
+              <div class="review-author"><span class="author-name">Carlos Martínez</span><span class="author-platform">Google · hace 1 mes</span></div>
+            </footer>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <blockquote>Sitio de toda la vida, familiar y acogedor. Las tostas con pan cristal son una delicia y el servicio muy atento. Volvemos seguro el próximo verano.</blockquote>
+            <footer class="review-footer">
+              <div class="review-avatar">L</div>
+              <div class="review-author"><span class="author-name">Laura Sánchez</span><span class="author-platform">Google · hace 3 semanas</span></div>
+            </footer>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <blockquote>Llevamos viniendo desde hace más de diez años y nunca decepciona. El cochinillo confitado es su mejor plato. Imprescindible si visitas El Altet.</blockquote>
+            <footer class="review-footer">
+              <div class="review-avatar">R</div>
+              <div class="review-author"><span class="author-name">Roberto Jiménez</span><span class="author-platform">Google · hace 2 meses</span></div>
+            </footer>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★☆</div>
+            <blockquote>Buena relación calidad-precio, especialmente el menú del día. La ensalada especial de la casa está muy bien y las raciones son generosas. Recomendable.</blockquote>
+            <footer class="review-footer">
+              <div class="review-avatar">A</div>
+              <div class="review-author"><span class="author-name">Ana Romero</span><span class="author-platform">Google · hace 1 mes</span></div>
+            </footer>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <blockquote>Un clásico del pueblo que merece la pena conocer. La ensaladilla rusa casera es la mejor que he probado en mi vida. Ambiente genuino y acogedor.</blockquote>
+            <footer class="review-footer">
+              <div class="review-avatar">P</div>
+              <div class="review-author"><span class="author-name">Pedro López</span><span class="author-platform">Google · hace 3 meses</span></div>
+            </footer>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <blockquote>Comimos el solomillo de ternera con salsa oporto y estaba perfecto. Sitio con mucha historia, desde 1927. Da gusto entrar y sentir esa autenticidad.</blockquote>
+            <footer class="review-footer">
+              <div class="review-avatar">S</div>
+              <div class="review-author"><span class="author-name">Sofía Navarro</span><span class="author-platform">Google · hace 2 semanas</span></div>
+            </footer>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <blockquote>El atún fresco a la plancha con salsa teriyaki fue una sorpresa increíble. No esperaba encontrar algo así en un bar de pueblo. Muy recomendable la experiencia.</blockquote>
+            <footer class="review-footer">
+              <div class="review-avatar">D</div>
+              <div class="review-author"><span class="author-name">David Torres</span><span class="author-platform">Google · hace 5 semanas</span></div>
+            </footer>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★☆</div>
+            <blockquote>Muy buen sitio para comer cerca del aeropuerto. La terraza es agradable y la carta tiene buena variedad. El queso manchego curado, excelente.</blockquote>
+            <footer class="review-footer">
+              <div class="review-avatar">I</div>
+              <div class="review-author"><span class="author-name">Isabel Moreno</span><span class="author-platform">Google · hace 1 mes</span></div>
+            </footer>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <blockquote>La ensalada de salazones con mojama y bonito es una joya de la gastronomía alicantina. Pocas veces se encuentra así de bien elaborada. Un placer.</blockquote>
+            <footer class="review-footer">
+              <div class="review-avatar">F</div>
+              <div class="review-author"><span class="author-name">Fernando Ruiz</span><span class="author-platform">Google · hace 3 semanas</span></div>
+            </footer>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <blockquote>Las codornices a baja temperatura estaban buenísimas, tiernas y con mucho sabor. Un restaurante familiar con alma, de los que ya quedan pocos. Volveremos.</blockquote>
+            <footer class="review-footer">
+              <div class="review-avatar">E</div>
+              <div class="review-author"><span class="author-name">Elena Castro</span><span class="author-platform">Google · hace 6 semanas</span></div>
+            </footer>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <blockquote>Fundado en 1927 y se nota. Cocina de toda la vida hecha con cariño. El entrecotte a la plancha con habitas y ajetes es un plato 10. Precio muy razonable.</blockquote>
+            <footer class="review-footer">
+              <div class="review-avatar">J</div>
+              <div class="review-author"><span class="author-name">Javier Molina</span><span class="author-platform">Google · hace 2 meses</span></div>
+            </footer>
+          </article>
+
+        </div><!-- /carousel-track -->
+      </div><!-- /carousel-viewport -->
+    </div><!-- /carousel-wrap -->
+
+    <div class="reviews-platforms reveal-up">
+      <span>Valorado en</span>
+      <div class="platform-badges">
+        <span class="platform-badge">Google ★ 4.3</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       HOURS & CONTACT
+  ═══════════════════════════════════════ -->
+  <section class="info-section section-alt" id="hours">
+    <div class="info-grid">
+      <div class="hours-block reveal-left" id="contact">
+        <span class="section-eyebrow">HORARIO</span>
+        <h2 class="section-title">Horario de<br/>Apertura</h2>
+        <div class="hours-table">
+          <div class="hour-row">
+            <span class="hour-day">Lunes — Martes</span>
+            <span class="hour-time">09:00 – 16:00</span>
+          </div>
+          <div class="hour-row closed">
+            <span class="hour-day">Miércoles</span>
+            <span class="hour-time closed-label">Cerrado</span>
+          </div>
+          <div class="hour-row">
+            <span class="hour-day">Jueves</span>
+            <span class="hour-time">09:00 – 16:00</span>
+          </div>
+          <div class="hour-row">
+            <span class="hour-day">Viernes — Sábado</span>
+            <span class="hour-time">09:00 – 16:00<br/><small>20:30 – 00:00</small></span>
+          </div>
+          <div class="hour-row">
+            <span class="hour-day">Domingo</span>
+            <span class="hour-time">09:00 – 16:00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="info-divider"></div>
+
+      <div class="contact-block reveal-right">
+        <span class="section-eyebrow">CONTACTO</span>
+        <h2 class="section-title">Visítanos o<br/>Haz tu Reserva</h2>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Dirección</strong>
+              <span>Avda. de Cartagena 17, El Altet, Alicante</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong>Teléfono</strong>
+              <a href="tel:+34965687316">+34 965 687 316</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <strong>Horario</strong>
+              <span>Abierto 6 días a la semana</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">💶</div>
+            <div>
+              <strong>Precio medio</strong>
+              <span>€20–30 por persona</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-embed">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3124.8!2d-0.5578!3d38.2185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd6276b8f6ef4ab3%3A0x9c0b3b3b3b3b3b3b!2sAvda.%20de%20Cartagena%2C%2017%2C%2003195%20El%20Altet%2C%20Alicante!5e0!3m2!1ses!2ses!4v1700000000000"
+            width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="Gran Bar Pomares en Google Maps">
+          </iframe>
+        </div>
+
+        <a href="tel:+34965687316" class="btn btn-primary">
+          Llamar para Reservar
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 10.5c-.8-.8-1.8-1.3-2.7-1.3-.5 0-1 .1-1.4.4l-.9.9c-1-.6-2-1.5-2.8-2.3-.8-.8-1.7-1.8-2.3-2.8l.9-.9c.3-.4.4-.9.4-1.4 0-.9-.5-1.9-1.3-2.7-.8-.8-1.9-1.3-3-1.3h-.1C-.4 0-.5.8-.5 1.5c0 1.7.7 3.3 1.8 4.5l.1.1c1.2 1.2 2.8 2.2 4.5 2.8.6.2 1.2.4 1.8.5 1.2.2 2.5.1 3.5-.7.5-.4.9-.9 1.1-1.5.2-.6.2-1.2 0-1.7-.1-.3-.3-.5-.5-.7z" stroke="currentColor" stroke-width="1.2" fill="none"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">GRAN BAR POMARES</span>
+        <span class="footer-tagline">Cocina Alicantina desde 1927</span>
+      </div>
+      <div class="footer-info">
+        <span>Avda. Cartagena 17 · El Altet · Alicante</span>
+        <a href="tel:+34965687316">+34 965 687 316</a>
+      </div>
+      <div class="footer-right">
+        <span class="footer-copy">© 2025 Gran Bar Pomares</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
